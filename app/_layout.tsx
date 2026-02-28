@@ -4,6 +4,10 @@ import { StatusBar } from 'expo-status-bar';
 import 'react-native-reanimated';
 
 import { useColorScheme } from '@/hooks/use-color-scheme';
+import { client } from '@/src/client/client.gen';
+
+
+console.log('Client config loaded:', client.getConfig())
 
 export const unstable_settings = {
   anchor: '(tabs)',
